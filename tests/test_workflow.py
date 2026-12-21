@@ -1,3 +1,4 @@
+
 def test_complete_home_insurance_workflow(flask_client, fastapi_client):
     owner_response = flask_client.post(
         "/owners",
@@ -26,7 +27,9 @@ def test_complete_home_insurance_workflow(flask_client, fastapi_client):
         f"/homes/{home_id}/policies",
         json={
             "policy_number": "WORKFLOW001",
-            "sum_insured": 1000000
+            "sum_insured": 1000000,
+            "start_date": "2026-01-01",
+            "end_date": "2027-12-31"
         }
     )
 

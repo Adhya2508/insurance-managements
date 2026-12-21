@@ -29,7 +29,9 @@ def test_create_policy(fastapi_client, flask_client):
         f"/homes/{home_id}/policies",
         json={
             "policy_number": "POL001",
-            "sum_insured": 500000
+            "sum_insured": 500000,
+            "start_date": "2026-01-01",
+            "end_date": "2027-12-31"
         }
     )
 
