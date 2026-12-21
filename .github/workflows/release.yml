@@ -57,7 +57,7 @@ jobs:
             "$IMAGE" sh -ec '
               cd /tmp
               python -m venv clean
-              clean/bin/pip install /wheels/*.whl pytest
+              clean/bin/pip install /wheels/*.whl pytest httpx2
               cp -r /app/tests .
               clean/bin/python -m pytest -v
             '
