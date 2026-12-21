@@ -1,3 +1,28 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "home-insurance-management"
+version = "1.0.0"
+description = "Home Insurance Management Application"
+requires-python = ">=3.12"
+dependencies = [
+    "flask",
+    "fastapi",
+    "uvicorn",
+    "sqlalchemy",
+    "pydantic",
+    "python-dotenv",
+    "pymysql",
+    "flask-openapi3[swagger]"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["insurance*"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
