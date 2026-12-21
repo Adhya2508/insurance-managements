@@ -1,0 +1,16 @@
+
+services:
+  flask:
+    image: hi_insurance:1
+    build: .
+    container_name: home_insurance_flask
+    ports:
+      - "5002:5002"
+    env_file:
+      - .env
+    networks:
+      - dataeng-databases_default
+
+networks:
+  dataeng-databases_default:
+    external: true

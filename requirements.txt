@@ -1,0 +1,13 @@
+
+flask
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-dotenv
+pymysql
+pytest
+pytest-cov
+httpx
+ruff
+flask-openapi3[swagger]
